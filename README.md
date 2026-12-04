@@ -7,9 +7,9 @@ PHP & Laravel developer! Indie dev. I enjoy working on open-source projects and 
 
 #### 📝 My recent blog posts ([subscribe to my newsletter](https://srwiez.com/?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez))
 
-- [I made another timelapse: designing the Agency Firewall homepage](https://srwiez.com/posts/designing-the-agency-firewall-homepage-timelapse?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 week ago_
-- [290 mockups, 36 versions, one website](https://srwiez.com/posts/290-mockups-36-versions-one-website?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _2 weeks ago_
-- [Produce good work with AI](https://srwiez.com/posts/produce-good-work-with-ai?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _4 weeks ago_
+- [I made another timelapse: designing the Agency Firewall homepage](https://srwiez.com/posts/designing-the-agency-firewall-homepage-timelapse?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _2 weeks ago_
+- [290 mockups, 36 versions, one website](https://srwiez.com/posts/290-mockups-36-versions-one-website?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _3 weeks ago_
+- [Produce good work with AI](https://srwiez.com/posts/produce-good-work-with-ai?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 month ago_
 - [php2shell: how we secured 300&#43; websites in only 24 hours](https://srwiez.com/posts/how-unolia-helped-me-keep-my-websites-secure-of-php2shell?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 month ago_
 - [Linux suspend on a T2 MacBook Pro: what actually worked](https://srwiez.com/posts/linux-suspend-on-a-t2-macbook-pro-what-actually-worked?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _4 months ago_
 
