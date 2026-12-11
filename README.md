@@ -7,11 +7,11 @@ PHP & Laravel developer! Indie dev. I enjoy working on open-source projects and 
 
 #### 📝 My recent blog posts ([subscribe to my newsletter](https://srwiez.com/?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez))
 
-- [I made another timelapse: designing the Agency Firewall homepage](https://srwiez.com/posts/designing-the-agency-firewall-homepage-timelapse?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _2 weeks ago_
-- [290 mockups, 36 versions, one website](https://srwiez.com/posts/290-mockups-36-versions-one-website?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _3 weeks ago_
+- [How the Laravel Cloud MCP fixed my app&#39;s config](https://srwiez.com/posts/how-the-laravel-cloud-mcp-fixed-my-app-config?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 day ago_
+- [I made another timelapse: designing the Agency Firewall homepage](https://srwiez.com/posts/designing-the-agency-firewall-homepage-timelapse?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _3 weeks ago_
+- [290 mockups, 36 versions, one website](https://srwiez.com/posts/290-mockups-36-versions-one-website?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _4 weeks ago_
 - [Produce good work with AI](https://srwiez.com/posts/produce-good-work-with-ai?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 month ago_
 - [php2shell: how we secured 300&#43; websites in only 24 hours](https://srwiez.com/posts/how-unolia-helped-me-keep-my-websites-secure-of-php2shell?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 month ago_
-- [Linux suspend on a T2 MacBook Pro: what actually worked](https://srwiez.com/posts/linux-suspend-on-a-t2-macbook-pro-what-actually-worked?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _4 months ago_
 
 #### 👨‍🔧 Currently helping with these projects ([sponsor me](https://github.com/sponsors/SRWieZ))
 
