@@ -7,7 +7,7 @@ PHP & Laravel developer! Indie dev. I enjoy working on open-source projects and 
 
 #### 📝 My recent blog posts ([subscribe to my newsletter](https://srwiez.com/?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez))
 
-- [How the Laravel Cloud MCP fixed my app&#39;s config](https://srwiez.com/posts/how-the-laravel-cloud-mcp-fixed-my-app-config?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _4 days ago_
+- [How the Laravel Cloud MCP fixed my app&#39;s config](https://srwiez.com/posts/how-the-laravel-cloud-mcp-fixed-my-app-config?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _5 days ago_
 - [I made another timelapse: designing the Agency Firewall homepage](https://srwiez.com/posts/designing-the-agency-firewall-homepage-timelapse?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _3 weeks ago_
 - [290 mockups, 36 versions, one website](https://srwiez.com/posts/290-mockups-36-versions-one-website?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 month ago_
 - [Produce good work with AI](https://srwiez.com/posts/produce-good-work-with-ai?utm_source=github&utm_medium=readme&utm_campaign=readme-srwiez) _1 month ago_
@@ -15,7 +15,7 @@ PHP & Laravel developer! Indie dev. I enjoy working on open-source projects and 
 
 #### 👨‍🔧 Currently helping with these projects ([sponsor me](https://github.com/sponsors/SRWieZ))
 
-- [unolia/unolia-cli](https://github.com/unolia/unolia-cli) → Command line for Unolia: deploys, DNS, issues and automations, for humans and agents _(2 days ago)_
+- [unolia/unolia-cli](https://github.com/unolia/unolia-cli) → Command line for Unolia: deploys, DNS, issues and automations, for humans and agents _(3 days ago)_
 - [NativePHP/mobile-air](https://github.com/NativePHP/mobile-air) → Create mobile applications with PHP _(2 weeks ago)_
 - [SRWieZ/leelabot.com](https://github.com/SRWieZ/leelabot.com) → Homepage for Leelabot, an administration bot for Urban Terror — a Laravel app exported to static HTML and served from GitHub Pages _(3 weeks ago)_
 - [SRWieZ/nativephp-mobile-screen](https://github.com/SRWieZ/nativephp-mobile-screen) → A NativePHP plugin for screen wake lock and brightness control. _(4 weeks ago)_
