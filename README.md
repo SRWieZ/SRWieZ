@@ -17,10 +17,11 @@ PHP & Laravel developer! Indie dev. I enjoy working on open-source projects and 
 
 - [unolia/unolia-cli](https://github.com/unolia/unolia-cli) → Command line for Unolia: deploys, DNS, issues and automations, for humans and agents _(1 day ago)_
 - [whatsdiff/whatsdiff](https://github.com/whatsdiff/whatsdiff) → CLI tool to see what has changed in your project&#39;s dependencies _(1 day ago)_
+- [agencyfirewall/laravel-guardian](https://github.com/agencyfirewall/laravel-guardian) → The open source firewall and WAF for Laravel. _(1 week ago)_
 - [NativePHP/mobile-air](https://github.com/NativePHP/mobile-air) → Create mobile applications with PHP _(1 month ago)_
 - [SRWieZ/leelabot.com](https://github.com/SRWieZ/leelabot.com) → Homepage for Leelabot, an administration bot for Urban Terror — a Laravel app exported to static HTML and served from GitHub Pages _(1 month ago)_
-- [SRWieZ/nativephp-mobile-screen](https://github.com/SRWieZ/nativephp-mobile-screen) → A NativePHP plugin for screen wake lock and brightness control. _(1 month ago)_
 - [SRWieZ/forge-heartbeats](https://github.com/SRWieZ/forge-heartbeats) → Monitor Laravel scheduled tasks with Laravel Forge Heartbeats API _(1 month ago)_
+- [SRWieZ/nativephp-mobile-screen](https://github.com/SRWieZ/nativephp-mobile-screen) → A NativePHP plugin for screen wake lock and brightness control. _(1 month ago)_
 - [SRWieZ/tailscale-notifier](https://github.com/SRWieZ/tailscale-notifier) →  _(2 months ago)_
 - [NativePHP/mobile-ui](https://github.com/NativePHP/mobile-ui) →  _(2 months ago)_
 
